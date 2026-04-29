@@ -31,7 +31,7 @@ export const Login = ({ onLogin }: LoginProps) => {
            <Zap size={40} className="text-primary fill-primary/20" />
         </div>
         <div className="text-center">
-          <h1 className="text-4xl font-bold tracking-tight text-dark">e<span className="text-primary">Drive</span></h1>
+          <h1 className="text-4xl font-bold tracking-tight text-dark">Drive<span className="text-primary">.co</span></h1>
           <p className="text-gray-400 font-medium text-sm mt-1">Mobilidade para quem move o futuro</p>
         </div>
       </div>
@@ -49,7 +49,7 @@ export const Login = ({ onLogin }: LoginProps) => {
             <input 
               type="email" 
               placeholder="seu@email.com" 
-              defaultValue="motorista@edrive.com.br"
+              defaultValue="motorista@drive.co"
               className="w-full h-12 bg-bg border-none rounded-2xl px-4 text-sm font-medium focus:ring-2 focus:ring-primary/20 outline-none transition-all"
             />
           </div>
@@ -87,7 +87,7 @@ export const Login = ({ onLogin }: LoginProps) => {
 
       <div className="mt-auto pt-10 text-center relative z-10">
         <p className="text-gray-400 text-sm font-medium">Ainda não tem conta?</p>
-        <button className="text-primary font-bold mt-1">Torne-se um parceiro eDrive</button>
+        <button className="text-primary font-bold mt-1">Torne-se um parceiro Drive.co</button>
       </div>
     </div>
   );

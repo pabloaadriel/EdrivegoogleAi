@@ -20,19 +20,21 @@ export const mockVehicles: Vehicle[] = [
     maxRangeKm: 291,
     pricePerDay: 185.00,
     status: 'rented',
-    image: 'https://images.unsplash.com/photo-1707238202581-229ae487cd2b?q=80&w=600&auto=format&fit=crop', // BYD Dolphin
+    category: 'Conforto',
+    image: 'https://www.byd.com/material/byd-site/br/product/dolphin-mini/order/pc/Orderfront4-Apricitywhite.jpg', 
   },
   {
     id: 'v2',
-    model: 'Peugeot e-208',
-    brand: 'Peugeot',
-    plate: 'EDR2E08',
-    battery: 92,
-    rangeKm: 312,
-    maxRangeKm: 340,
-    pricePerDay: 210.00,
+    model: 'BYD Dolphin Mini',
+    brand: 'BYD',
+    plate: 'EDR2MINI',
+    battery: 100,
+    rangeKm: 280,
+    maxRangeKm: 280,
+    pricePerDay: 155.00,
     status: 'available',
-    image: 'https://images.unsplash.com/photo-1627453819248-f3d9c2860d2b?q=80&w=600&auto=format&fit=crop', // Peugeot e-208
+    category: 'Econômica',
+    image: 'https://canalve.com.br/wp-content/uploads/2024/08/byd_dolphinmini-polar-black_0001-jpg.webp',
   },
   {
     id: 'v3',
@@ -44,14 +46,15 @@ export const mockVehicles: Vehicle[] = [
     maxRangeKm: 185,
     pricePerDay: 140.00,
     status: 'available',
-    image: 'https://images.unsplash.com/photo-1698226064956-65be49102ca1?q=80&w=600&auto=format&fit=crop', // Renault Kwid e-tech
+    category: 'Econômica',
+    image: 'https://i.ytimg.com/vi/Ba3-Hye6EiU/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCF0BQTEnYFwT6A81VKa-SiEm2KsQ',
   },
 ];
 
 export const mockStations: ChargingStation[] = [
   {
     id: 's1',
-    name: 'eDrive Mossoró Centro',
+    name: 'Drive.co Mossoró Centro',
     address: 'Av. João da Escóssia, 1231',
     slotsAvailable: 3,
     power: '22 kW',
@@ -60,7 +63,7 @@ export const mockStations: ChargingStation[] = [
   },
   {
     id: 's2',
-    name: 'eDrive Abolição',
+    name: 'Drive.co Abolição',
     address: 'Av. Pres. Dutra, 456',
     slotsAvailable: 1,
     power: '22 kW',
@@ -69,7 +72,7 @@ export const mockStations: ChargingStation[] = [
   },
   {
     id: 's3',
-    name: 'eDrive Alto de São Manoel',
+    name: 'Drive.co Alto de São Manoel',
     address: 'R. Francisco M. da Silva, 89',
     slotsAvailable: 2,
     power: '22 kW',

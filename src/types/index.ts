@@ -17,6 +17,7 @@ export interface Vehicle {
   maxRangeKm: number;
   pricePerDay: number;
   status: 'available' | 'rented' | 'maintenance';
+  category: 'Econômica' | 'Conforto' | 'Premium';
   image: string;
 }
 

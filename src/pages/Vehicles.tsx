@@ -13,7 +13,9 @@ export const Vehicles = () => {
   const [filter, setFilter] = useState('Todas');
   const [selectedVehicle, setSelectedVehicle] = useState<Vehicle | null>(null);
 
-  const filteredVehicles = vehicles; 
+  const filteredVehicles = filter === 'Todas' 
+    ? vehicles 
+    : vehicles.filter(v => v.category === filter); 
 
   return (
     <div className="space-y-6">
@@ -45,6 +47,9 @@ export const Vehicles = () => {
               <div className="absolute top-3 left-3 flex gap-2">
                  <span className="bg-white/90 backdrop-blur rounded-lg px-2 py-1 text-[10px] font-bold shadow-sm">
                    {vehicle.brand}
+                 </span>
+                 <span className="bg-dark/80 backdrop-blur rounded-lg px-2 py-1 text-[10px] font-bold text-white shadow-sm">
+                   {vehicle.category}
                  </span>
                  <span className={`px-2 py-1 rounded-lg text-[10px] font-bold text-white shadow-sm ${vehicle.status === 'available' ? 'bg-primary' : 'bg-orange-500'}`}>
                    {vehicle.status === 'available' ? 'Livre' : 'Já Reservado'}
